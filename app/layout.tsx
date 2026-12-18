@@ -28,7 +28,10 @@ export const metadata: Metadata = {
     "Redux Toolkit",
     "TanStack Query",
     "React Flow",
-    "MUI",
+    "MUI Data Grid Premium",
+    "MUI X Charts",
+    "Playwright",
+    "GitLab CI/CD",
     "Mumbai",
     profile.name,
   ],
@@ -59,7 +62,20 @@ const jsonLd = {
   image: `${SITE_URL}/myImage.webp`,
   address: { "@type": "PostalAddress", addressLocality: "Mumbai", addressCountry: "IN" },
   sameAs: [profile.github, profile.linkedin],
-  knowsAbout: ["React", "TypeScript", "Next.js", "Tailwind CSS", "Redux Toolkit", "TanStack Query", "React Flow", "Node.js"],
+  knowsAbout: [
+    "React",
+    "TypeScript",
+    "Next.js",
+    "Tailwind CSS",
+    "Redux Toolkit",
+    "TanStack Query",
+    "React Flow",
+    "MUI Data Grid Premium",
+    "Playwright",
+    "Vitest",
+    "Jest",
+    "Node.js",
+  ],
 }
 
 export default function RootLayout({
